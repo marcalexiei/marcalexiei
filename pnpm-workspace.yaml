@@ -2,6 +2,9 @@ dedupePeers: true
 dedupePeerDependents: true
 autoDedupe: true
 
+lockfile:
+  includeResolutionSettings: true
+
 trustPolicy: no-downgrade
 
 allowBuilds:
