@@ -38,7 +38,9 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
 
-    environment: cards-updater
+    environment:
+      name: cards-updater
+      deployment: false
 
     permissions:
       contents: read # the app token, not GITHUB_TOKEN, pushes the branch and opens the PR
