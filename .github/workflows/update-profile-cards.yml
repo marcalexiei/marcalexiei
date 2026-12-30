@@ -54,6 +54,7 @@ jobs:
           "username": "${{ github.repository_owner }}",
           "show": "contributed_to_all_time,prs_reviewed",
           "hide": "contributed_to",
+          "hide_rank": "true",
           "show_icons": "true",
           "include_all_commits": "true",
           "number_format": "long"
