@@ -59,6 +59,19 @@ jobs:
           "include_all_commits": "true",
           "number_format": "long"
         }
+      LANGUAGES_DARK_CARD: profile/languages-dark.svg
+      LANGUAGES_LIGHT_CARD: profile/languages-light.svg
+      # Ranked by repository count: by size, TypeScript takes 96% of the card
+      LANGUAGES_CARD_OPTIONS: |
+        {
+          "username": "${{ github.repository_owner }}",
+          "title": "Languages by repository",
+          "layout": "compact",
+          "langs_count": "8",
+          "size_weight": "0",
+          "count_weight": "1",
+          "card_width": "420"
+        }
 
     steps:
       - name: Checkout
@@ -82,6 +95,8 @@ jobs:
           {
             echo "dark=$(jq -c '. + {theme: "cobalt_dark"}' <<< "${CARD_OPTIONS}")"
             echo "light=$(jq -c '. + {theme: "cobalt_light"}' <<< "${CARD_OPTIONS}")"
+            echo "languages-dark=$(jq -c '. + {theme: "cobalt_dark"}' <<< "${LANGUAGES_CARD_OPTIONS}")"
+            echo "languages-light=$(jq -c '. + {theme: "cobalt_light"}' <<< "${LANGUAGES_CARD_OPTIONS}")"
           } >> "${GITHUB_OUTPUT}"
 
       - name: Generate stats card (dark) - ${{ env.DARK_CARD }}
@@ -98,6 +113,22 @@ jobs:
           card: stats
           options: ${{ steps.options.outputs.light }}
           path: ${{ env.LIGHT_CARD }}
+          token: ${{ steps.credentials.outputs.token }}
+
+      - name: Generate languages card (dark) - ${{ env.LANGUAGES_DARK_CARD }}
+        uses: stats-forge/github-stats-forge-action@7bed01281707010a9ea3d49d3bca36929f255af4 # v0.18.0
+        with:
+          card: top-langs
+          options: ${{ steps.options.outputs.languages-dark }}
+          path: ${{ env.LANGUAGES_DARK_CARD }}
+          token: ${{ steps.credentials.outputs.token }}
+
+      - name: Generate languages card (light) - ${{ env.LANGUAGES_LIGHT_CARD }}
+        uses: stats-forge/github-stats-forge-action@7bed01281707010a9ea3d49d3bca36929f255af4 # v0.18.0
+        with:
+          card: top-langs
+          options: ${{ steps.options.outputs.languages-light }}
+          path: ${{ env.LANGUAGES_LIGHT_CARD }}
           token: ${{ steps.credentials.outputs.token }}
 
       - name: Create Pull Request
