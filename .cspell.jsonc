@@ -10,7 +10,9 @@
     "Westworld",
 
     // Tools
+    "katex",
     "lefthook",
+    "micromark",
     "Parla",
     "zizmor",
 

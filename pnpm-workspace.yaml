@@ -10,6 +10,10 @@ trustPolicy: no-downgrade
 allowBuilds:
   lefthook: true
 
+overrides:
+  # its own ^0.16.0 range stops short of the security fix
+  micromark-extension-math>katex: ^0.18.2
+
 minimumReleaseAge: 1440
 minimumReleaseAgeExclude:
   # The cooling-off period buys nothing against our own packages.
