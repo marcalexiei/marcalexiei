@@ -22,6 +22,22 @@ I came to report a bug and stayed to fix your tooling.
   <img
     alt="Marco Pasqualetti's GitHub stats"
     src="./profile/stats-light.svg"
+    height="200"
+  />
+</picture>
+<picture>
+  <source
+    srcset="./profile/languages-dark.svg"
+    media="(prefers-color-scheme: dark)"
+  />
+  <source
+    srcset="./profile/languages-light.svg"
+    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+  />
+  <img
+    alt="The languages Marco Pasqualetti uses, by repository"
+    src="./profile/languages-light.svg"
+    height="200"
   />
 </picture>
 
@@ -35,7 +51,7 @@ I came to report a bug and stayed to fix your tooling.
 
 </details>
 
-<details>
+<details open>
 <summary>⌨️🖱️ Video Games</summary>
 
 - Halo 💍

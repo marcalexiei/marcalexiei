@@ -1,0 +1,216 @@
+<svg width="420" height="199" viewBox="0 0 420 199" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-id desc-id">
+  <title id="title-id">Languages by repository</title>
+  <desc id="desc-id">TypeScript 44.58%, JavaScript 27.71%, HTML 7.23%, SCSS 6.02%, Shell 3.61%, Astro 2.41%, CSS 2.41%, Awk 2.41%, Other 3.61%</desc>
+  <style>
+    .header {
+      font: 600 18px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: #2b5cff;
+      animation: fadeInAnimation 0.8s ease-in-out backwards;
+    }
+    /* The icon reads against the title rather than with it, so it keeps its own color. */
+    .title-icon {
+      fill: #2b5cff;
+      animation: fadeInAnimation 0.8s ease-in-out backwards;
+    }
+    .title-accent {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: trailAnimation 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s backwards;
+    }
+    @supports(-moz-appearance: auto) {
+      /* Selector detects Firefox */
+      .header {
+        font-size: 15.5px;
+      }
+    }
+    @keyframes slideInAnimation {
+      from {
+        width: 0;
+      }
+      to {
+        width: calc(100%-100px);
+      }
+    }
+    @keyframes growWidthAnimation {
+      from {
+        width: 0;
+      }
+      to {
+        width: 100%;
+      }
+    }
+    .stat {
+      font: 400 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: #121833;
+    }
+    @supports(-moz-appearance: auto) {
+      /* Selector detects Firefox */
+      .stat {
+        font-size: 12px;
+      }
+    }
+    .bold {
+      font-weight: 600;
+    }
+    .lang-name {
+      font: 400 11px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: #121833;
+    }
+    .stagger {
+      animation: fadeInAnimation 0.3s ease-in-out backwards;
+    }
+    #rect-mask rect {
+      animation: slideInAnimation 1s ease-in-out backwards;
+    }
+    .lang-progress {
+      animation: growWidthAnimation 0.6s ease-in-out backwards;
+    }
+    .progress-background {
+      fill: #ddd;
+    }
+    .lang-tip {
+      animation: fadeInAnimation 0.4s ease-in-out backwards;
+    }
+    /* Animations */
+    @keyframes scaleInAnimation {
+      from {
+        transform: translate(-5px, 5px) scale(0);
+      }
+      to {
+        transform: translate(-5px, 5px) scale(1);
+      }
+    }
+    @keyframes fadeInAnimation {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+    @keyframes trailAnimation {
+      from {
+        transform: scaleX(0);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0s !important;
+        animation-delay: 0s !important;
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="heat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" class="heat-0" stop-color="#0891b2" />
+      <stop offset="0.55" class="heat-1" stop-color="#2b5cff" />
+      <stop offset="1" class="heat-2" stop-color="#6d3cf0" />
+    </linearGradient>
+    <linearGradient id="heat-trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" class="heat-0" stop-color="#0891b2" />
+      <stop offset="0.3" class="heat-1" stop-color="#2b5cff" />
+      <stop offset="0.7" class="heat-2" stop-color="#6d3cf0" stop-opacity="0.5" />
+      <stop offset="1" class="heat-2" stop-color="#6d3cf0" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="heat-band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" class="band-0" stop-color="#0891b2" stop-opacity="0.05" />
+      <stop offset="0.55" class="band-1" stop-color="#2b5cff" stop-opacity="0.05" />
+      <stop offset="1" class="band-2" stop-color="#6d3cf0" stop-opacity="0.035" />
+    </linearGradient>
+    <radialGradient id="heat-glow" cx="0.95" cy="1.05" r="0.8">
+      <stop offset="0" class="glow-core" stop-color="#2b5cff" stop-opacity="0.05" />
+      <stop offset="0.45" class="glow-edge" stop-color="#6d3cf0" stop-opacity="0.017" />
+      <stop offset="1" class="heat-2" stop-color="#6d3cf0" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect data-testid="card-bg" class="card-bg" x="0.5" y="0.5" rx="14" height="99%" width="419" stroke="#2b5cff4d" fill="#f7f9ff" stroke-opacity="1" />
+  <rect data-testid="card-glow" x="0.5" y="0.5" rx="14" height="99%" width="419" fill="url(#heat-glow)" />
+  <path data-testid="title-band" d="M0.5 14.5a14 14 0 0 1 14 -14h391a14 14 0 0 1 14 14v26.5h-419z" fill="url(#heat-band)" />
+  <g data-testid="card-title" transform="translate(18, 25)">
+    <g>
+      <svg class="title-icon" x="0" y="-13" viewBox="0 0 16 16" version="1.1" width="16" height="16">
+        <path d="M4.72 3.22a.75.75 0 0 1 1.06 1.06L2.06 8l3.72 3.72a.75.75 0 1 1-1.06 1.06L.47 8.53a.75.75 0 0 1 0-1.06Zm6.56 0a.75.75 0 1 0-1.06 1.06L13.94 8l-3.72 3.72a.75.75 0 1 0 1.06 1.06l4.25-4.25a.75.75 0 0 0 0-1.06Z" />
+      </svg>
+    </g>
+    <g transform="translate(25, 0)">
+      <text x="0" y="0" class="header" data-testid="header">Languages by repository</text>
+    </g>
+    <rect data-testid="title-accent" class="title-accent" x="0" y="8" width="263.5" height="2" rx="1" fill="url(#heat-trail)" />
+  </g>
+  <g data-testid="main-card-body" transform="translate(0, 50)">
+    <svg data-testid="lang-items" x="18">
+      <mask id="rect-mask">
+        <rect x="0" y="0" width="384" height="8" fill="white" rx="4" />
+      </mask>
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="171.18" height="8" fill="#3178c6" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="171.18" y="0" width="106.41" height="8" fill="#f1e05a" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="277.59000000000003" y="0" width="27.76" height="8" fill="#e34c26" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="305.35" y="0" width="23.13" height="8" fill="#c6538c" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="328.48" y="0" width="13.88" height="8" fill="#89e051" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="342.36" y="0" width="19.25" height="8" fill="#ff5a03" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="351.61" y="0" width="19.25" height="8" fill="#663399" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="360.86" y="0" width="19.25" height="8" fill="#c30e9b" />
+      <rect mask="url(#rect-mask)" data-testid="lang-progress" x="370.11" y="0" width="13.88" height="8" fill="#858585" />
+      <g transform="translate(0, 25)">
+        <g>
+          <g>
+            <g class="stagger" style="animation-delay: 450ms">
+              <circle cx="5" cy="6" r="5" fill="#3178c6" />
+              <text data-testid="lang-name" x="15" y="10" class="lang-name">TypeScript 44.58%</text>
+            </g>
+          </g>
+          <g transform="translate(0, 25)">
+            <g class="stagger" style="animation-delay: 600ms">
+              <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+              <text data-testid="lang-name" x="15" y="10" class="lang-name">JavaScript 27.71%</text>
+            </g>
+          </g>
+          <g transform="translate(0, 50)">
+            <g class="stagger" style="animation-delay: 750ms">
+              <circle cx="5" cy="6" r="5" fill="#e34c26" />
+              <text data-testid="lang-name" x="15" y="10" class="lang-name">HTML 7.23%</text>
+            </g>
+          </g>
+          <g transform="translate(0, 75)">
+            <g class="stagger" style="animation-delay: 900ms">
+              <circle cx="5" cy="6" r="5" fill="#c6538c" />
+              <text data-testid="lang-name" x="15" y="10" class="lang-name">SCSS 6.02%</text>
+            </g>
+          </g>
+          <g transform="translate(0, 100)">
+            <g class="stagger" style="animation-delay: 1050ms">
+              <circle cx="5" cy="6" r="5" fill="#89e051" />
+              <text data-testid="lang-name" x="15" y="10" class="lang-name">Shell 3.61%</text>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(150, 0)">
+          <g>
+            <g class="stagger" style="animation-delay: 450ms">
+              <circle cx="5" cy="6" r="5" fill="#ff5a03" />
+              <text data-testid="lang-name" x="15" y="10" class="lang-name">Astro 2.41%</text>
+            </g>
+          </g>
+          <g transform="translate(0, 25)">
+            <g class="stagger" style="animation-delay: 600ms">
+              <circle cx="5" cy="6" r="5" fill="#663399" />
+              <text data-testid="lang-name" x="15" y="10" class="lang-name">CSS 2.41%</text>
+            </g>
+          </g>
+          <g transform="translate(0, 50)">
+            <g class="stagger" style="animation-delay: 750ms">
+              <circle cx="5" cy="6" r="5" fill="#c30e9b" />
+              <text data-testid="lang-name" x="15" y="10" class="lang-name">Awk 2.41%</text>
+            </g>
+          </g>
+          <g transform="translate(0, 75)">
+            <g class="stagger" style="animation-delay: 900ms">
+              <circle cx="5" cy="6" r="5" fill="#858585" />
+              <text data-testid="lang-name" x="15" y="10" class="lang-name">Other 3.61%</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </svg>
+  </g>
+</svg>
