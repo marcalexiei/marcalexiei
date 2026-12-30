@@ -27,8 +27,6 @@ I came to report a bug and stayed to fix your tooling.
 
 ## 😺 Interests
 
-Below, you'll find a collection of my favorite topics across various areas of interest:
-
 <details>
 <summary>📚 History</summary>
 
@@ -55,7 +53,7 @@ Below, you'll find a collection of my favorite topics across various areas of in
 - Star Wars ✨
 - Marvel 📓 & 🎥 (Thanos team!)
 - For All Mankind 🌌
-- WestWorld 🦾
+- Westworld 🦾
 - Breaking Bad 💊
 
 </details>
@@ -63,22 +61,3 @@ Below, you'll find a collection of my favorite topics across various areas of in
 ## ⚡ Fun fact
 
 Sometimes I pretend to be an Imperial Stormtrooper or Darth Maul
-
-## README Repo CI status
-
-[CIBadge]: https://img.shields.io/github/actions/workflow/status/marcalexiei/marcalexiei/ci.yml?style=for-the-badge&logo=github&event=push&label=CI
-[CIURL]: https://github.com/marcalexiei/marcalexiei/actions/workflows/ci.yml
-
-[![CI][CIBadge]][CIURL]
-
-<!--
-Here are some ideas to get you started:
-
--  ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
--->
