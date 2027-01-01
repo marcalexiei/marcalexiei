@@ -12,7 +12,7 @@ allowBuilds:
 
 overrides:
   # its own ^0.16.0 range stops short of the security fix
-  micromark-extension-math>katex: ^0.18.2
+  micromark-extension-math>katex: ^0.19.0
 
 minimumReleaseAge: 1440
 minimumReleaseAgeExclude:
